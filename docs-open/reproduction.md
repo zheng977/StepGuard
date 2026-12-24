@@ -5,10 +5,8 @@ three supported goals because they have different hardware and dependency
 requirements:
 
 1. **Use a released checkpoint**: run static or dynamic evaluation now.
-2. **Reproduce SFT**: fine-tune Qwen3-4B on SFT-3K after the planned data
-   release.
-3. **Reproduce Balance-GRPO**: continue from an SFT checkpoint on RL-4K after
-   the planned data release.
+2. **Reproduce SFT**: fine-tune Qwen3-4B on the released SFT-3K corpus.
+3. **Reproduce Balance-GRPO**: continue from an SFT checkpoint on the released RL-4K corpus.
 
 The repository intentionally does not include model weights, training data,
 intermediate checkpoints, cluster launchers, or third-party training source.
@@ -45,7 +43,14 @@ huggingface-cli download ninty-seven/StepGuard \
   --local-dir "$PWD/artifacts/StepGuard"
 ```
 
-The following data layout will apply after the planned corpus release:
+Download the released [StepGuard-Data](https://huggingface.co/datasets/ninty-seven/stepguard_data) corpus separately:
+
+```bash
+hf download ninty-seven/stepguard_data --repo-type dataset \
+  --local-dir "$PWD/artifacts/stepguard-data"
+```
+
+The data directory contains:
 
 ```text
 stepguard-data/
@@ -121,11 +126,10 @@ third-party benchmark checkout and its dependencies. The exact intervention
 policy and reported metrics are documented in
 [dynamic_evaluation.md](dynamic_evaluation.md).
 
-## 6. Reproduce SFT After Data Release
+## 6. Reproduce SFT
 
-SFT uses the external LLaMA-Factory CLI. The SFT-3K corpus is not included in
-the initial code-and-model release, so this section becomes runnable after the
-data release. Install LLaMA-Factory outside this repository, then ensure
+SFT uses the external LLaMA-Factory CLI and the separately released SFT-3K
+corpus downloaded in Section 2. Install LLaMA-Factory outside this repository, then ensure
 `llamafactory-cli` is available on `PATH`.
 
 ```bash
@@ -149,9 +153,9 @@ external LLaMA-Factory version used for a fully environment-pinned training
 reproduction; do not silently substitute an arbitrary newer version when
 comparing paper numbers.
 
-## 7. Reproduce Balance-GRPO After Data Release
+## 7. Reproduce Balance-GRPO
 
-This stage additionally requires the planned RL-4K corpus. It uses external
+This stage additionally requires the released RL-4K corpus. It uses external
 SLIME pinned to commit
 `2640e6cd98c864231b570425e0877dcff295984c` and the compatible Megatron-LM
 checkout required by that SLIME revision.

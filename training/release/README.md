@@ -4,11 +4,11 @@ This directory documents the released StepGuard training recipe without
 vendoring a training framework. The data format, hyperparameters, reward, and
 Balance-GRPO update are framework-independent.
 
-## Planned Data Release
+## Data Release
 
-The final SFT-3K/RL-4K data release and StepGen engine are forthcoming. This
-directory publishes the training recipe and reference implementation now so
-that the method is auditable.
+The final SFT-3K/RL-4K corpus is available as [StepGuard-Data](https://huggingface.co/datasets/ninty-seven/stepguard_data).
+This directory publishes
+the training recipe and reference implementation so that the method is auditable.
 
 | Split | Rows | Format | Use |
 |---|---:|---|---|
@@ -50,10 +50,10 @@ There are two supported reproduction levels:
   `2640e6cd98c864231b570425e0877dcff295984c`. The framework source and
   cluster-specific launch environment are intentionally not vendored here.
 
-## Runnable Entry Points After Data Release
+## Runnable Entry Points
 
-After the data release, download the corpus to a local directory and set
-`DATA_ROOT` to that directory. Its expected layout will be:
+Download the released corpus to a local directory and set
+`DATA_ROOT` to that directory. Its layout is:
 
 ```text
 DATA_ROOT/

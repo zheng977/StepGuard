@@ -9,10 +9,13 @@
   &nbsp;|&nbsp; 💻 <a href="https://github.com/zheng977/StepGuard">Code</a>
 </p>
 
-> **StepGuard** is a 4B guard model that checks tool actions before execution
-> and audits completed agent trajectories. It is trained with **StepGen** for
+> **StepGuard** is an open-source 4B guardrail for real-time agent safety and
+> trajectory auditing. It checks proposed tool actions before execution and
+> audits completed LLM-agent trajectories. It is trained with **StepGen** for
 > scalable step-level supervision and **Balance-GRPO** for balancing safety and
 > utility.
+
+**Keywords:** agent safety, agent auditing, LLM agents, guardrails, AI security, tool-use safety.
 
 ## 🔥 News
 
@@ -47,7 +50,6 @@
 |---|---|---|
 | **StepGuard-4B** | [ninty-seven/StepGuard](https://huggingface.co/ninty-seven/StepGuard) | ✅ Released |
 | SFT-3K / RL-4K corpus | [StepGuard-Data](https://huggingface.co/datasets/ninty-seven/stepguard_data) | ✅ Released |
-| StepGen data-generation engine | -- | Planned |
 
 ## 📊 Main Results
 
@@ -153,7 +155,6 @@ Balance-GRPO implementation, SLIME adapter, and hyperparameter recipe are in
 The final **SFT-3K/RL-4K training corpus** is available as
 [StepGuard-Data](https://huggingface.co/datasets/ninty-seven/stepguard_data),
 with separate `sft3k` and `rl4k` subsets, loading examples, and sampling manifests.
-The StepGen data-generation engine is planned for a subsequent release.
 
 ## 📚 Documentation
 

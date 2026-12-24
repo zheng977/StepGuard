@@ -10,8 +10,8 @@ external dependency setup, and validation steps.
 | SFT | 3,000 examples | 2 epochs of supervised fine-tuning |
 | RL | 4,000 prompts | 100 GRPO rollout updates |
 
-The final SFT-3K/RL-4K data release is forthcoming. Once released, its
-expected structure will be:
+The final SFT-3K/RL-4K corpus is available as [StepGuard-Data](https://huggingface.co/datasets/ninty-seven/stepguard_data).
+Download it and use the following structure:
 
 ```text
 DATA_ROOT/

@@ -18,11 +18,11 @@ unreleased data-generation assets are intentionally excluded.
 5. [Dynamic Protocol](dynamic_evaluation.md): the paper's self-reflect
    feedback setting for interactive benchmarks.
 6. [Training](training.md): the published SFT/RL recipe and Balance-GRPO
-   reference implementation; end-to-end data release is forthcoming.
+   reference implementation and released training corpus.
 
 The released checkpoints are hosted separately on Hugging Face. The final
-SFT-3K/RL-4K corpus and StepGen data-generation engine are planned for a
-follow-up release.
+SFT-3K/RL-4K corpus is available as [StepGuard-Data](https://huggingface.co/datasets/ninty-seven/stepguard_data).
+The StepGen data-generation engine is not included in this release.
 
 ## Scope
 
