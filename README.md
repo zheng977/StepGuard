@@ -19,6 +19,10 @@
 
 ## 🔥 News
 
+- **[2026-12-24]** [**AgentDoG2**](https://arxiv.org/abs/2611.41434) cites and evaluates StepGuard-4B.
+  In its reported benchmarks (Tables 3 and 7), StepGuard achieves **77.4%** overall trajectory-level accuracy
+  versus **78.5%** for GPT-6.1-Sol, and **93.4%** overall pre-execution step-level accuracy
+  versus **83.8%**, with comparable worst-class recall (81.8% vs. 82.5%).
 - **[2026-09-22]** We release [**StepGuard-Data**](https://huggingface.co/datasets/ninty-seven/stepguard_data),
   the final training corpus with **3,000 SFT** and **4,000 RL** examples for
   action-level guarding and trajectory-level auditing.
